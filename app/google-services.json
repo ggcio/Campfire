@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "869385424838",
+    "project_id": "campfire2-6d5f8",
+    "storage_bucket": "campfire2-6d5f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:869385424838:android:3e73f31df0d37748636cc7",
+        "android_client_info": {
+          "package_name": "com.example.campfire2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSWJ5yu89_CJLQ2HU9HlJgKcYKTlyXDv8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
